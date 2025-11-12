@@ -1,0 +1,277 @@
+body{
+    background: url("https://images.saymedia-content.com/.image/t_share/MTkyOTkyMzE2OTQ3MDQ3NjQ1/website-background-templates.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-family: sans-serif;
+}
+
+.container{
+    border:1px solid rgb(169, 243, 219);
+    border-top-left-radius: 4em;
+    border-bottom-right-radius: 4em;
+    width:50em;
+    height:100%;
+    margin:auto;
+    align-items: center;
+    background-color:aliceblue ;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.3);
+    /* box-shadow: inset 5px 5px 10px rgba(0,0,0,0.5); */
+
+
+}
+
+.name h3{
+    color:whitesmoke;
+    font-size: 1.3em;
+     margin-left: 8em;
+    letter-spacing: 0.4em;
+    
+}
+.name h3::first-letter{
+    font-size: 2em;
+    color:#2A1470
+}
+.name p{
+    color:whitesmoke;
+    font-size:14px;
+    margin-left: 10em;
+    word-spacing:1em;
+    letter-spacing: 0.1em;
+  
+}
+.box-1 hr{
+    width:250px;
+    margin-left: 10em;
+    border: 1px solid #FFAF36;
+}
+
+.box-1{
+    display:flex;
+    flex-direction: row;
+    border:none;
+    width:45em;
+    height:8em;
+    margin: 15px;
+   box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.3);
+    padding:10px 20px 30px;
+     border-top-left-radius: 3em;
+    border-bottom-right-radius:3em ;
+    background-color: rgb(152, 7, 152);
+}
+.my-img{
+   
+    height:9.5em;
+    margin: 10px;
+    border:3px solid antiquewhite;
+    box-shadow:10px 10px 20px rgba(0, 0, 0, 0.5) ;
+    background:url("./Myimage.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-top-left-radius: 2em;
+    border-bottom-right-radius: 2em;
+    flex:1;
+    width:50px;
+
+}
+.name{
+flex:3;
+}
+
+.box-2{
+
+    margin: 15px;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.3);
+    border-top-left-radius: 3em;
+    border-bottom-right-radius:3em ;
+    background-color:rgb(244, 181, 125);  
+}
+.container-2{
+    display: flex;
+    flex-direction: row;
+}
+.contact{
+    padding: 10px 20px 10px;
+}
+.box-2 h3{
+    color:rgb(101, 8, 101)
+}
+.contact h5{
+    color:#f12356;
+}
+.box-2 li{
+     color:#f12356;
+}
+.R-container{
+    padding:10px 20px 10px;
+}
+.R-container h3{
+    color:#F5406D
+}
+.Profile p{
+    line-height: 1.5em;
+    word-spacing: 0.5em;
+    text-align: justify;
+    text-indent: 50px;
+}
+a{
+    text-decoration:none;
+    color:#2A1470;
+}
+.R-container p{
+   color:#2A1470; 
+}
+
+.slide{
+  min-height: 35vh;
+  width:80%;
+  border: 5px solid rgb(152, 7, 152);
+  margin:2.5rem auto;
+  border-radius: 5px;
+  box-shadow: 8px 8px 20px rgba(0,0,0,0.5);
+  position:relative;
+  background: url("./Projects/weather.png") center/cover;
+}
+
+.BTN-left{
+  position: absolute;
+  top:50%;
+  left:-6%;
+  transform: translateY(calc(-50%));
+  cursor: pointer;
+}
+.BTN-right{
+  position: absolute;
+  top:50%;
+  right:-6%;
+  transform: translateY(calc(-50%));
+  cursor: pointer;
+}
+/* 📱 Tablet View */
+@media (max-width: 1024px) {
+  .container {
+    width: 80%;
+    height:100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+
+  .box-1 {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width:50%;
+    height: auto;
+  }
+
+  .my-img {
+    width: 50px;
+    height: 80px;
+    margin: 0 auto;
+    border-radius: 50%;
+    background-size: cover;
+    padding:120px;
+
+  }
+
+  .name h3 {
+    margin-left: 0;
+    letter-spacing: 0.2em;
+  }
+
+  .name p, 
+  .box-1 hr {
+    margin-left: 0;
+    width:300px;
+  }
+
+  .container-2 {
+    flex-direction: column;
+  }
+
+  .box-2 {
+    width: 65%;
+    display: flex;
+    flex-direction: column;
+   margin-left: 150px;
+   
+  }
+  .R-container{
+    width:60%;
+   
+    display: flex;
+    flex-direction: column;
+   margin-left: 120px;
+  }
+}
+
+/* 📞 Mobile View */
+@media (max-width: 768px) {
+  body {
+    background-size: contain;
+  }
+
+  .container {
+    width: 95%;
+    padding: 10px;
+    height:100%;
+  }
+
+  .box-1 {
+    flex-direction: column;
+    height: auto;
+    text-align: center;
+    padding: 15px;
+    width:60%;
+  }
+
+  .my-img {
+    width: 1px;
+    height: 1px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    padding:80px;
+  }
+
+  .name h3 {
+    font-size: 1.1em;
+    letter-spacing: 0.2em;
+  }
+
+  .name p {
+    font-size: 12px;
+    word-spacing: 0.3em;
+    width:250px;
+    margin-left:30px;
+    padding:10px
+  }
+  .name hr{
+    width:50%;
+    margin-left:60px ;
+  }
+
+  .R-container {
+    padding: 10px;
+  }
+
+  .Profile p {
+    text-indent: 20px;
+    font-size: 14px;
+    line-height: 1.5em;
+    word-spacing: 0.5em;
+    text-align: justify;
+    text-indent: 50px;
+    margin-right: 80px;
+    width:100%
+   
+  }
+
+  .box-2 {
+    /* border-radius: 20px; */
+    margin: 10px 0;
+    padding: 10px;
+    margin-left: 50px;
+    width:70%
+  }
+}
